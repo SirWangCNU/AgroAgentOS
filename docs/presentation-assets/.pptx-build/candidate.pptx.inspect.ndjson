@@ -1,0 +1,111 @@
+{"kind":"deck","id":"pr/pyki6w","name":"Deck"}
+{"kind":"layout","layoutId":"0c558653-4dac-4295-bdfd-839a7d34255d","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"e438e49e-f8e3-4d5b-b4e8-4703ae113bfa","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/dyhp2m","slide":1,"title":"AgroAgentOS 智农协同平台技术路线图","textShapes":60}
+{"kind":"textbox","id":"sh/kny1grit","slide":1,"name":"标题","text":"AgroAgentOS 智农协同平台技术路线图","textPreview":"AgroAgentOS 智农协同平台技术路线图","textChars":23,"textLines":1,"bbox":[80,46,1700,62]}
+{"kind":"textbox","id":"sh/jmp07m1o","slide":1,"name":"副标题","text":"以 LangGraph 为决策主线，结合混合检索与工具调用，形成可迭代的农业问题求解流程","textPreview":"以 LangGraph 为决策主线，结合混合检索与工具调用，形成可迭代的农业问题求解流程","textChars":44,"textLines":1,"bbox":[82,112,1710,35]}
+{"kind":"shape","id":"sh/y1gjeh03","slide":1,"name":"标题分隔线","bbox":[80,161,1760,0]}
+{"kind":"textbox","id":"sh/tsridgjq","slide":1,"name":"阶段1","text":"01  需求输入","textPreview":"01  需求输入","textChars":8,"textLines":1,"bbox":[80,193,280,35]}
+{"kind":"textbox","id":"sh/sry1kbi5","slide":1,"name":"阶段2","text":"02  多智能体决策流程","textPreview":"02  多智能体决策流程","textChars":12,"textLines":1,"bbox":[398,193,560,35]}
+{"kind":"textbox","id":"sh/7qp0b61k","slide":1,"name":"阶段4","text":"04  决策输出","textPreview":"04  决策输出","textChars":8,"textLines":1,"bbox":[1569,193,271,35]}
+{"kind":"shape","id":"sh/6pgji10z","slide":1,"name":"需求输入框","bbox":[80,250,256,382]}
+{"kind":"shape","id":"sh/hwrihgjm","slide":1,"name":"输入框标题线","bbox":[80,250,256,9]}
+{"kind":"textbox","id":"sh/gvi1obi1","slide":1,"name":"农业问题标题","text":"农业问题","textPreview":"农业问题","textChars":4,"textLines":1,"bbox":[108,279,210,42]}
+{"kind":"textbox","id":"sh/mhoruxgr","slide":1,"name":"病虫害识别","text":"病虫害识别","textPreview":"病虫害识别","textChars":5,"textLines":1,"bbox":[108,335,210,30]}
+{"kind":"textbox","id":"sh/7ixs3ixc","slide":1,"name":"种植与管理咨询","text":"种植与管理咨询","textPreview":"种植与管理咨询","textChars":7,"textLines":1,"bbox":[108,376,210,30]}
+{"kind":"textbox","id":"sh/8j69wnyh","slide":1,"name":"行情与经营分析","text":"行情与经营分析","textPreview":"行情与经营分析","textChars":7,"textLines":1,"bbox":[108,417,210,30]}
+{"kind":"shape","id":"sh/94fa5sf2","slide":1,"name":"输入内容分隔线","bbox":[108,472,200,0]}
+{"kind":"textbox","id":"sh/u5oryxgn","slide":1,"name":"交互入口标题","text":"交互入口","textPreview":"交互入口","textChars":4,"textLines":1,"bbox":[108,488,210,42]}
+{"kind":"textbox","id":"sh/v6xs72x8","slide":1,"name":"前端","text":"React Web 前端","textPreview":"React Web 前端","textChars":12,"textLines":1,"bbox":[108,538,210,28]}
+{"kind":"textbox","id":"sh/w7q907yt","slide":1,"name":"输入方式","text":"文本 / 图像 / 流式反馈","textPreview":"文本 / 图像 / 流式反馈","textChars":14,"textLines":1,"bbox":[108,568,218,28]}
+{"kind":"shape","id":"sh/h8za9cfe","slide":1,"name":"决策输出框","bbox":[1569,250,271,382]}
+{"kind":"shape","id":"sh/a94rmdgj","slide":1,"name":"输出框标题线","bbox":[1569,250,271,9]}
+{"kind":"textbox","id":"sh/bad8vyx4","slide":1,"name":"农业建议标题","text":"农业决策建议","textPreview":"农业决策建议","textChars":6,"textLines":1,"bbox":[1597,279,230,42]}
+{"kind":"textbox","id":"sh/fipg7a9k","slide":1,"name":"病害诊断","text":"病害诊断与防治","textPreview":"病害诊断与防治","textChars":7,"textLines":1,"bbox":[1597,335,225,30]}
+{"kind":"textbox","id":"sh/uhgfe5sz","slide":1,"name":"种植管理","text":"种植管理方案","textPreview":"种植管理方案","textChars":6,"textLines":1,"bbox":[1597,376,225,30]}
+{"kind":"textbox","id":"sh/h4ry9krq","slide":1,"name":"市场分析","text":"市场与农场分析","textPreview":"市场与农场分析","textChars":7,"textLines":1,"bbox":[1597,417,225,30]}
+{"kind":"shape","id":"sh/g3ixgfa5","slide":1,"name":"输出内容分隔线","bbox":[1597,472,215,0]}
+{"kind":"textbox","id":"sh/7epw3q98","slide":1,"name":"报告标题","text":"结构化报告","textPreview":"结构化报告","textChars":5,"textLines":1,"bbox":[1597,488,225,42]}
+{"kind":"textbox","id":"sh/6dgfa5s3","slide":1,"name":"报告要素1","text":"结论 · 依据","textPreview":"结论 · 依据","textChars":7,"textLines":1,"bbox":[1597,538,225,28]}
+{"kind":"textbox","id":"sh/tg7y50re","slide":1,"name":"报告要素2","text":"风险提示 · 行动建议","textPreview":"风险提示 · 行动建议","textChars":11,"textLines":1,"bbox":[1597,568,225,28]}
+{"kind":"shape","id":"sh/sfyxcvat","slide":1,"name":"多智能体流程框","bbox":[391,250,1122,382]}
+{"kind":"shape","id":"sh/ra9gfu9s","slide":1,"name":"流程框标题线","bbox":[391,250,1122,9]}
+{"kind":"textbox","id":"sh/q90fmps7","slide":1,"name":"流程说明","text":"LangGraph 状态图 · Skill Playbook 引导 · 执行过程受安全护栏约束","textPreview":"LangGraph 状态图 · Skill Playbook 引导 · 执行过程受安全护栏约束","textChars":47,"textLines":1,"bbox":[423,276,1030,32]}
+{"kind":"shape","id":"sh/8fud0rqp","slide":1,"name":"技能路由框","bbox":[423,339,245,155]}
+{"kind":"textbox","id":"sh/9g3u9w7a","slide":1,"name":"技能路由中文名","text":"技能路由","textPreview":"技能路由","textChars":4,"textLines":1,"bbox":[445,352,210,43]}
+{"kind":"textbox","id":"sh/mdcvyh8j","slide":1,"name":"技能路由英文名","text":"Skill Router","textPreview":"Skill Router","textChars":12,"textLines":1,"bbox":[445,394,210,30]}
+{"kind":"shape","id":"sh/nelc7mp4","slide":1,"name":"技能路由内部分隔线","bbox":[445,427,201,0]}
+{"kind":"textbox","id":"sh/wjud4rql","slide":1,"name":"技能路由说明1","text":"识别问题意图","textPreview":"识别问题意图","textChars":6,"textLines":1,"bbox":[445,439,210,29]}
+{"kind":"textbox","id":"sh/xknudw76","slide":1,"name":"技能路由说明2","text":"匹配农业技能","textPreview":"匹配农业技能","textChars":6,"textLines":1,"bbox":[445,466,210,27]}
+{"kind":"shape","id":"sh/ahcv218v","slide":1,"name":"任务规划框","bbox":[696,339,245,155]}
+{"kind":"textbox","id":"sh/vilcb6p0","slide":1,"name":"任务规划中文名","text":"任务规划","textPreview":"任务规划","textChars":4,"textLines":1,"bbox":[718,352,210,43]}
+{"kind":"textbox","id":"sh/kned8bqx","slide":1,"name":"任务规划英文名","text":"Planner","textPreview":"Planner","textChars":7,"textLines":1,"bbox":[718,394,210,30]}
+{"kind":"shape","id":"sh/5onuhg7i","slide":1,"name":"任务规划内部分隔线","bbox":[718,427,201,0]}
+{"kind":"textbox","id":"sh/5wfuxwbi","slide":1,"name":"任务规划说明1","text":"读取技能 Playbook","textPreview":"读取技能 Playbook","textChars":13,"textLines":1,"bbox":[718,439,210,29]}
+{"kind":"textbox","id":"sh/4v6dorux","slide":1,"name":"任务规划说明2","text":"生成多步执行计划","textPreview":"生成多步执行计划","textChars":8,"textLines":1,"bbox":[718,466,210,27]}
+{"kind":"shape","id":"sh/3uxcv6tc","slide":1,"name":"任务执行框","bbox":[969,339,245,155]}
+{"kind":"textbox","id":"sh/it4vm1cr","slide":1,"name":"任务执行中文名","text":"任务执行","textPreview":"任务执行","textChars":4,"textLines":1,"bbox":[991,352,210,43]}
+{"kind":"textbox","id":"sh/hsvutwbm","slide":1,"name":"任务执行英文名","text":"Executor","textPreview":"Executor","textChars":8,"textLines":1,"bbox":[991,394,210,30]}
+{"kind":"shape","id":"sh/grmdkru1","slide":1,"name":"任务执行内部分隔线","bbox":[991,427,201,0]}
+{"kind":"textbox","id":"sh/vqdcrmdg","slide":1,"name":"任务执行说明1","text":"调用知识与工具","textPreview":"调用知识与工具","textChars":7,"textLines":1,"bbox":[991,439,210,29]}
+{"kind":"textbox","id":"sh/up4vihcv","slide":1,"name":"任务执行说明2","text":"完成当前计划步骤","textPreview":"完成当前计划步骤","textChars":8,"textLines":1,"bbox":[991,466,210,27]}
+{"kind":"shape","id":"sh/1oze5gbq","slide":1,"name":"结果评估框","bbox":[1242,339,245,155]}
+{"kind":"textbox","id":"sh/0nqdwbu5","slide":1,"name":"结果评估中文名","text":"结果评估","textPreview":"结果评估","textChars":4,"textLines":1,"bbox":[1264,352,210,43]}
+{"kind":"textbox","id":"sh/yhgjatob","slide":1,"name":"结果评估英文名","text":"Replanner","textPreview":"Replanner","textChars":9,"textLines":1,"bbox":[1264,394,210,30]}
+{"kind":"shape","id":"sh/zi903y5w","slide":1,"name":"结果评估内部分隔线","bbox":[1264,427,201,0]}
+{"kind":"textbox","id":"sh/kji1cj6h","slide":1,"name":"结果评估说明1","text":"判断是否完成","textPreview":"判断是否完成","textChars":6,"textLines":1,"bbox":[1264,439,210,29]}
+{"kind":"textbox","id":"sh/lkr25on2","slide":1,"name":"结果评估说明2","text":"调整计划与技能","textPreview":"调整计划与技能","textChars":7,"textLines":1,"bbox":[1264,466,210,27]}
+{"kind":"shape","id":"sh/atgj69of","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/bup0ze50","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/cvy18j6l","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/xg7i1onq","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/upkjidoj","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/vqtkbi54","slide":1,"name":"继续执行竖线1","bbox":[1364,494,0,39]}
+{"kind":"shape","id":"sh/rulg3a5g","slide":1,"name":"继续执行横线","bbox":[1092,533,272,0]}
+{"kind":"shape","id":"sh/6tcfa54v","slide":1,"name":"继续执行竖线2","bbox":[1092,505,0,28]}
+{"kind":"shape","id":"sh/tw3y503m","slide":1,"name":"继续执行箭头","bbox":[1085,494,14,10]}
+{"kind":"textbox","id":"sh/svuxcfm1","slide":1,"name":"继续执行标签","text":"继续执行","textPreview":"继续执行","textChars":4,"textLines":1,"bbox":[1138,505,150,30]}
+{"kind":"shape","id":"sh/fy5g7als","slide":1,"name":"重新规划竖线1","bbox":[1412,494,0,84]}
+{"kind":"shape","id":"sh/excze547","slide":1,"name":"重新规划横线","bbox":[819,578,593,0]}
+{"kind":"shape","id":"sh/10ny9k3i","slide":1,"name":"重新规划竖线2","bbox":[819,505,0,73]}
+{"kind":"shape","id":"sh/gzehgfmd","slide":1,"name":"重新规划箭头","bbox":[812,494,14,10]}
+{"kind":"textbox","id":"sh/3m5gbulo","slide":1,"name":"重新规划标签","text":"必要时重新规划 / 切换技能","textPreview":"必要时重新规划 / 切换技能","textChars":14,"textLines":1,"bbox":[924,547,380,28]}
+{"kind":"textbox","id":"sh/21wzip43","slide":1,"name":"分支注释","text":"图中实线表示常规循环；虚线表示技能重选后的重新规划分支。","textPreview":"图中实线表示常规循环；虚线表示技能重选后的重新规划分支。","textChars":28,"textLines":1,"bbox":[423,591,1070,27]}
+{"kind":"textbox","id":"sh/kryxsz2h","slide":1,"name":"阶段3","text":"03  知识与工具支撑","textPreview":"03  知识与工具支撑","textChars":11,"textLines":1,"bbox":[80,679,300,35]}
+{"kind":"textbox","id":"sh/ls7y14j2","slide":1,"name":"支撑说明","text":"为 Executor 提供依据和实时信息","textPreview":"为 Executor 提供依据和实时信息","textChars":20,"textLines":1,"bbox":[80,718,290,32]}
+{"kind":"shape","id":"sh/ypgfqpkb","slide":1,"name":"RAG知识检索框","bbox":[390,681,550,223]}
+{"kind":"textbox","id":"sh/zqpgzu1w","slide":1,"name":"RAG标题","text":"农业知识检索（RAG）","textPreview":"农业知识检索（RAG）","textChars":11,"textLines":1,"bbox":[420,698,485,42]}
+{"kind":"shape","id":"sh/c3exof25","slide":1,"name":"RAG分隔线","bbox":[420,747,490,0]}
+{"kind":"shape","id":"sh/xonexkjq","slide":1,"name":"检索步骤1","bbox":[420,776,105,49]}
+{"kind":"textbox","id":"sh/q1wfm5kf","slide":1,"name":"检索步骤1名称","text":"BM25","textPreview":"BM25","textChars":4,"textLines":1,"bbox":[422,781,101,38]}
+{"kind":"shape","id":"sh/b25wva1k","slide":1,"name":"检索步骤2","bbox":[551,776,112,49]}
+{"kind":"textbox","id":"sh/ozexkf29","slide":1,"name":"检索步骤2名称","text":"Milvus","textPreview":"Milvus","textChars":6,"textLines":1,"bbox":[553,781,108,38]}
+{"kind":"shape","id":"sh/p0netkju","slide":1,"name":"检索步骤3","bbox":[690,776,83,49]}
+{"kind":"textbox","id":"sh/hwrmxs3i","slide":1,"name":"检索步骤3名称","text":"RRF","textPreview":"RRF","textChars":3,"textLines":1,"bbox":[692,781,79,38]}
+{"kind":"shape","id":"sh/gvy5472x","slide":1,"name":"检索步骤4","bbox":[799,776,111,49]}
+{"kind":"textbox","id":"sh/vup4v2lc","slide":1,"name":"检索步骤4名称","text":"Reranker","textPreview":"Reranker","textChars":8,"textLines":1,"bbox":[801,781,107,38]}
+{"kind":"textbox","id":"sh/utgn2xkr","slide":1,"name":"RAG说明1","text":"文档分块与向量化，结合精确匹配与语义检索","textPreview":"文档分块与向量化，结合精确匹配与语义检索","textChars":20,"textLines":1,"bbox":[420,838,495,30]}
+{"kind":"textbox","id":"sh/50rm1c3e","slide":1,"name":"RAG说明2","text":"融合排序后返回相关证据","textPreview":"融合排序后返回相关证据","textChars":11,"textLines":1,"bbox":[420,868,495,30]}
+{"kind":"shape","id":"sh/4zi5872t","slide":1,"name":"BM25与Milvus","bbox":[525,800,20,0]}
+{"kind":"shape","id":"sh/3y94z2l8","slide":1,"name":"Milvus与RRF","bbox":[663,800,21,0]}
+{"kind":"shape","id":"sh/ix0n6xkn","slide":1,"name":"RRF与Reranker","bbox":[773,800,20,0]}
+{"kind":"shape","id":"sh/dob65cjq","slide":1,"name":"工具服务框","bbox":[969,681,544,223]}
+{"kind":"textbox","id":"sh/s3i5cr25","slide":1,"name":"工具服务标题","text":"工具服务（本地工具 + MCP）","textPreview":"工具服务（本地工具 + MCP）","textChars":16,"textLines":1,"bbox":[999,698,485,42]}
+{"kind":"shape","id":"sh/a9cj690n","slide":1,"name":"工具服务分隔线","bbox":[999,747,484,0]}
+{"kind":"shape","id":"sh/balkze1s","slide":1,"name":"本地工具框","bbox":[999,776,210,49]}
+{"kind":"shape","id":"sh/wbu18jid","slide":1,"name":"MCP工具框","bbox":[1235,776,248,49]}
+{"kind":"textbox","id":"sh/xc321ojy","slide":1,"name":"本地工具","text":"本地农业工具","textPreview":"本地农业工具","textChars":6,"textLines":1,"bbox":[1002,782,204,36]}
+{"kind":"textbox","id":"sh/ydwjat0j","slide":1,"name":"MCP工具","text":"MCP 远程工具","textPreview":"MCP 远程工具","textChars":8,"textLines":1,"bbox":[1238,782,242,36]}
+{"kind":"textbox","id":"sh/jy5k3y14","slide":1,"name":"本地工具说明","text":"图像分析、市场信息、知识检索等","textPreview":"图像分析、市场信息、知识检索等","textChars":15,"textLines":1,"bbox":[999,838,480,30]}
+{"kind":"textbox","id":"sh/kze1c3ip","slide":1,"name":"MCP工具说明","text":"天气、联网搜索等实时服务","textPreview":"天气、联网搜索等实时服务","textChars":12,"textLines":1,"bbox":[999,868,480,30]}
+{"kind":"shape","id":"sh/l0n25oja","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/61w3et0f","slide":1,"bbox":[0,0,0,0]}
+{"kind":"shape","id":"sh/725k7y10","slide":1,"name":"平台基础分隔线","bbox":[80,944,1760,0]}
+{"kind":"textbox","id":"sh/4ni5472p","slide":1,"name":"平台基础标题","text":"平台基础","textPreview":"平台基础","textChars":4,"textLines":1,"bbox":[80,963,145,39]}
+{"kind":"textbox","id":"sh/5or6dcja","slide":1,"name":"平台基础FastAPI 服务层","text":"FastAPI 服务层","textPreview":"FastAPI 服务层","textChars":11,"textLines":1,"bbox":[258,963,220,39]}
+{"kind":"textbox","id":"sh/il0n2hkj","slide":1,"name":"平台基础多模型接入","text":"多模型接入","textPreview":"多模型接入","textChars":5,"textLines":1,"bbox":[498,963,175,39]}
+{"kind":"textbox","id":"sh/jm9ob214","slide":1,"name":"平台基础SQLite / MySQL","text":"SQLite / MySQL","textPreview":"SQLite / MySQL","textChars":14,"textLines":1,"bbox":[701,963,230,39]}
+{"kind":"textbox","id":"sh/sb258r2l","slide":1,"name":"平台基础Redis","text":"Redis","textPreview":"Redis","textChars":5,"textLines":1,"bbox":[978,963,110,39]}
+{"kind":"textbox","id":"sh/tcb6hwj6","slide":1,"name":"平台基础Milvus","text":"Milvus","textPreview":"Milvus","textChars":6,"textLines":1,"bbox":[1110,963,135,39]}
+{"kind":"textbox","id":"sh/6pkn6hkf","slide":1,"name":"平台基础鉴权与异常降级","text":"鉴权与异常降级","textPreview":"鉴权与异常降级","textChars":7,"textLines":1,"bbox":[1301,963,265,39]}
+{"kind":"notes","id":"nt/dyhp2m","slide":1,"text":""}

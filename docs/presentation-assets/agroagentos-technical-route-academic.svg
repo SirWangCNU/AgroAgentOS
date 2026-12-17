@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">AgroAgentOS 智农协同平台技术路线图</title>
+  <desc id="desc">白底科研论文风格技术路线图。农业问题经 Web 前端进入 LangGraph 的技能路由、规划、执行和重规划流程；混合 RAG 与工具服务为执行节点提供依据；最终形成农业决策建议。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#356451" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#7D9188" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", Arial, sans-serif; }
+      .title { fill:#17241D; font-size:45px; font-weight:700; }
+      .subtitle { fill:#596A60; font-size:21px; }
+      .stage { fill:#285C43; font-size:20px; font-weight:700; letter-spacing:1px; }
+      .heading { fill:#1B2921; font-size:25px; font-weight:700; }
+      .body { fill:#35443B; font-size:20px; }
+      .minor { fill:#65746A; font-size:18px; }
+      .node { fill:#1C2B22; font-size:24px; font-weight:700; }
+      .node-en { fill:#587163; font-size:18px; }
+      .node-desc { fill:#46584A; font-size:18px; }
+      .chip { fill:#2C4C39; font-size:18px; font-weight:600; }
+      .foot { fill:#6D7A71; font-size:16px; }
+    </style>
+  </defs>
+
+  <!-- Paper background and figure heading -->
+  <rect width="1920" height="1080" fill="#FFFFFF"/>
+  <text x="80" y="91" class="title">AgroAgentOS 智农协同平台技术路线图</text>
+  <text x="82" y="135" class="subtitle">以 LangGraph 为决策主线，结合混合检索与工具调用，形成可迭代的农业问题求解流程</text>
+  <line x1="80" y1="161" x2="1840" y2="161" stroke="#9FB2A5" stroke-width="1.5"/>
+
+  <!-- Stage headings -->
+  <text x="80" y="215" class="stage">01  需求输入</text>
+  <text x="398" y="215" class="stage">02  多智能体决策流程</text>
+  <text x="1569" y="215" class="stage">04  决策输出</text>
+
+  <!-- Left input panel -->
+  <rect x="80" y="250" width="256" height="382" rx="8" fill="#FFFFFF" stroke="#AEBDB2" stroke-width="1.8"/>
+  <rect x="80" y="250" width="256" height="9" fill="#2F6A4C"/>
+  <text x="108" y="308" class="heading">农业问题</text>
+  <text x="108" y="357" class="body">病虫害识别</text>
+  <text x="108" y="398" class="body">种植与管理咨询</text>
+  <text x="108" y="439" class="body">行情与经营分析</text>
+  <line x1="108" y1="472" x2="308" y2="472" stroke="#D9E1DB" stroke-width="1.5"/>
+  <text x="108" y="517" class="heading">交互入口</text>
+  <text x="108" y="553" class="minor">React Web 前端</text>
+  <text x="108" y="583" class="minor">文本 / 图像 / 流式反馈</text>
+
+  <!-- Agent process frame -->
+  <rect x="391" y="250" width="1122" height="382" rx="8" fill="#FFFFFF" stroke="#AEBDB2" stroke-width="1.8"/>
+  <rect x="391" y="250" width="1122" height="9" fill="#2F6A4C"/>
+  <text x="423" y="297" class="minor">LangGraph 状态图 · Skill Playbook 引导 · 执行过程受安全护栏约束</text>
+
+  <!-- Agent nodes -->
+  <g transform="translate(423,339)">
+    <rect width="245" height="155" rx="6" fill="#F8FAF8" stroke="#769B80" stroke-width="1.7"/>
+    <text x="22" y="42" class="node">技能路由</text>
+    <text x="22" y="70" class="node-en">Skill Router</text>
+    <line x1="22" y1="88" x2="223" y2="88" stroke="#D6E2D9"/>
+    <text x="22" y="119" class="node-desc">识别问题意图</text>
+    <text x="22" y="145" class="node-desc">匹配农业技能</text>
+  </g>
+  <g transform="translate(696,339)">
+    <rect width="245" height="155" rx="6" fill="#F8FAF8" stroke="#769B80" stroke-width="1.7"/>
+    <text x="22" y="42" class="node">任务规划</text>
+    <text x="22" y="70" class="node-en">Planner</text>
+    <line x1="22" y1="88" x2="223" y2="88" stroke="#D6E2D9"/>
+    <text x="22" y="119" class="node-desc">读取技能 Playbook</text>
+    <text x="22" y="145" class="node-desc">生成多步执行计划</text>
+  </g>
+  <g transform="translate(969,339)">
+    <rect width="245" height="155" rx="6" fill="#F1F7F2" stroke="#356A4B" stroke-width="2.2"/>
+    <text x="22" y="42" class="node">任务执行</text>
+    <text x="22" y="70" class="node-en">Executor</text>
+    <line x1="22" y1="88" x2="223" y2="88" stroke="#C5D9CA"/>
+    <text x="22" y="119" class="node-desc">调用知识与工具</text>
+    <text x="22" y="145" class="node-desc">完成当前计划步骤</text>
+  </g>
+  <g transform="translate(1242,339)">
+    <rect width="245" height="155" rx="6" fill="#F8FAF8" stroke="#769B80" stroke-width="1.7"/>
+    <text x="22" y="42" class="node">结果评估</text>
+    <text x="22" y="70" class="node-en">Replanner</text>
+    <line x1="22" y1="88" x2="223" y2="88" stroke="#D6E2D9"/>
+    <text x="22" y="119" class="node-desc">判断是否完成</text>
+    <text x="22" y="145" class="node-desc">调整计划与技能</text>
+  </g>
+  <path d="M668 417 H688" fill="none" stroke="#356451" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M941 417 H961" fill="none" stroke="#356451" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M1214 417 H1234" fill="none" stroke="#356451" stroke-width="2.3" marker-end="url(#arrow)"/>
+
+  <!-- Distinct graph feedback routes -->
+  <path d="M1364 494 V533 H1092 V501" fill="none" stroke="#7D9188" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+  <text x="1138" y="527" class="minor">继续执行</text>
+  <path d="M1412 494 V578 H819 V501" fill="none" stroke="#7D9188" stroke-width="1.8" stroke-dasharray="7 6" marker-end="url(#arrowMuted)"/>
+  <text x="924" y="572" class="minor">必要时重新规划 / 切换技能</text>
+  <text x="423" y="608" class="foot">图中实线表示常规循环；虚线表示技能重选后的重新规划分支。</text>
+
+  <!-- Main direction arrows -->
+  <path d="M336 436 H382" fill="none" stroke="#356451" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M1513 436 H1558" fill="none" stroke="#356451" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <!-- Right output panel -->
+  <rect x="1569" y="250" width="271" height="382" rx="8" fill="#FFFFFF" stroke="#AEBDB2" stroke-width="1.8"/>
+  <rect x="1569" y="250" width="271" height="9" fill="#2F6A4C"/>
+  <text x="1597" y="308" class="heading">农业决策建议</text>
+  <text x="1597" y="357" class="body">病害诊断与防治</text>
+  <text x="1597" y="398" class="body">种植管理方案</text>
+  <text x="1597" y="439" class="body">市场与农场分析</text>
+  <line x1="1597" y1="472" x2="1812" y2="472" stroke="#D9E1DB" stroke-width="1.5"/>
+  <text x="1597" y="517" class="heading">结构化报告</text>
+  <text x="1597" y="553" class="minor">结论 · 依据</text>
+  <text x="1597" y="583" class="minor">风险提示 · 行动建议</text>
+
+  <!-- Capability section -->
+  <text x="80" y="703" class="stage">03  知识与工具支撑</text>
+  <text x="80" y="737" class="minor">为 Executor 提供依据和实时信息</text>
+
+  <rect x="390" y="681" width="550" height="223" rx="8" fill="#FFFFFF" stroke="#AEBDB2" stroke-width="1.8"/>
+  <text x="420" y="728" class="heading">农业知识检索（RAG）</text>
+  <line x1="420" y1="747" x2="910" y2="747" stroke="#D9E1DB"/>
+  <rect x="420" y="776" width="105" height="49" rx="5" fill="#F7FAF7" stroke="#B3C7B8"/>
+  <text x="472" y="807" class="chip" text-anchor="middle">BM25</text>
+  <rect x="551" y="776" width="112" height="49" rx="5" fill="#F7FAF7" stroke="#B3C7B8"/>
+  <text x="607" y="807" class="chip" text-anchor="middle">Milvus</text>
+  <rect x="690" y="776" width="83" height="49" rx="5" fill="#F7FAF7" stroke="#B3C7B8"/>
+  <text x="731" y="807" class="chip" text-anchor="middle">RRF</text>
+  <rect x="799" y="776" width="111" height="49" rx="5" fill="#F1F7F2" stroke="#709C7B"/>
+  <text x="854" y="807" class="chip" text-anchor="middle">Reranker</text>
+  <path d="M525 800 H543 M663 800 H681 M773 800 H791" fill="none" stroke="#6D8975" stroke-width="1.7" marker-end="url(#arrowMuted)"/>
+  <text x="420" y="861" class="minor">文档分块与向量化 → 精确匹配 + 语义检索</text>
+  <text x="420" y="887" class="minor">融合排序 → 相关证据返回</text>
+
+  <rect x="969" y="681" width="544" height="223" rx="8" fill="#FFFFFF" stroke="#AEBDB2" stroke-width="1.8"/>
+  <text x="999" y="728" class="heading">工具服务（本地工具 + MCP）</text>
+  <line x1="999" y1="747" x2="1483" y2="747" stroke="#D9E1DB"/>
+  <rect x="999" y="776" width="210" height="49" rx="5" fill="#F7FAF7" stroke="#B3C7B8"/>
+  <text x="1104" y="807" class="chip" text-anchor="middle">本地农业工具</text>
+  <rect x="1235" y="776" width="248" height="49" rx="5" fill="#F1F7F2" stroke="#709C7B"/>
+  <text x="1359" y="807" class="chip" text-anchor="middle">MCP 远程工具</text>
+  <text x="999" y="861" class="minor">图像分析、市场信息、知识检索等</text>
+  <text x="999" y="887" class="minor">天气、联网搜索等实时服务</text>
+
+  <!-- Capability dependency to Executor -->
+  <path d="M665 681 V655 H1049 V621" fill="none" stroke="#7D9188" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+  <path d="M1241 681 V655 H1130 V621" fill="none" stroke="#7D9188" stroke-width="1.8" marker-end="url(#arrowMuted)"/>
+
+  <!-- Foundation line -->
+  <line x1="80" y1="944" x2="1840" y2="944" stroke="#B5C3B9" stroke-width="1.5"/>
+  <text x="80" y="987" class="stage">平台基础</text>
+  <text x="258" y="987" class="body">FastAPI 服务层</text>
+  <text x="498" y="987" class="body">多模型接入</text>
+  <text x="701" y="987" class="body">SQLite / MySQL</text>
+  <text x="978" y="987" class="body">Redis</text>
+  <text x="1110" y="987" class="body">Milvus</text>
+  <text x="1301" y="987" class="body">鉴权与异常降级</text>
+  <text x="1838" y="1041" class="foot" text-anchor="end">AgroAgentOS · Technical Route</text>
+</svg>
